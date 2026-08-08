@@ -38,3 +38,4 @@ public class Main {
         System.out.printf("%nValor total del inventario en piso: $%.2f%n", valorTotalInventario);
     }
 }
+// Proyecto completado
